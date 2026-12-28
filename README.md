@@ -11,6 +11,18 @@
   <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License">
 </p>
 
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <img src="assets/readme-banner.png" alt="Astryx Expert Skill — visual overview" width="100%">
+</p>
+
 Astryx Expert is a comprehensive agent skill for building, customizing, debugging, and maintaining React applications with **Astryx**. It gives AI coding agents a repeatable workflow for discovering the real APIs in the installed version, composing native components, working with themes, and validating finished interfaces.
 
 > This is an independent community skill, not an official Astryx product. The installed Astryx release, its CLI, and version-matched documentation are the source of truth.
