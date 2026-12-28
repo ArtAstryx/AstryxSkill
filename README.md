@@ -1,276 +1,170 @@
-Astryx Expert Skill
-
 <p align="center">
-<strong>Your AI-powered expert guide to the Astryx React Design System.</strong>
+  <strong>Astryx Expert Skill</strong><br>
+  Your AI-powered expert guide to the Astryx React Design System.
 </p>
 
 <p align="center">
-A comprehensive AI skill for building, customizing, and understanding React applications with Astryx.
+  <img src="https://img.shields.io/badge/React-19%2B-61DAFB?logo=react&logoColor=black" alt="React 19+">
+  <img src="https://img.shields.io/badge/AI-Skill-8A2BE2" alt="AI Skill">
+  <img src="https://img.shields.io/badge/TypeScript-Supported-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/StyleX-Supported-blue" alt="StyleX">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License">
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/React-19%2B-61DAFB?logo=react&logoColor=black" alt="React 19+"/>
-<img src="https://img.shields.io/badge/AI-Skill-8A2BE2" alt="AI Skill"/>
-<img src="https://img.shields.io/badge/TypeScript-Supported-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/StyleX-Supported-blue" alt="StyleX"/>
-<img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License"/>
-</p>
+Astryx Expert is a comprehensive agent skill for building, customizing, debugging, and maintaining React applications with **Astryx**. It gives AI coding agents a repeatable workflow for discovering the real APIs in the installed version, composing native components, working with themes, and validating finished interfaces.
 
-Overview
+> This is an independent community skill, not an official Astryx product. The installed Astryx release, its CLI, and version-matched documentation are the source of truth.
 
-Astryx Expert Skill is a specialized AI skill designed to help AI coding agents understand and work professionally with the Astryx React Design System.
+## What's included
 
-It gives AI agents structured knowledge about Astryx architecture, components, APIs, styling, theming, customization, and development workflows.
+- `SKILL.md` — main instructions and task routing for AI agents
+- `knowledge/` — in-depth technical reference
+- `skills/` — focused specialist skills
+- `workflows/` — step-by-step implementation playbooks
+- `examples/` — prompt examples and review checklists
+- `templates/` — reusable planning and bug-report templates
+- `scripts/` — small local inspection and consistency helpers
 
-Instead of generating generic React interfaces, the skill guides AI agents to use Astryx's native components, follow its design principles, and produce consistent, maintainable, production-ready code.
+## Capabilities
 
-Whether you're building a dashboard, SaaS application, admin panel, settings page, or a complete product interface, Astryx Expert helps your AI agent work with Astryx more effectively.
+| Area | Coverage |
+|---|---|
+| Component engineering | Discover components, verify APIs, compose accessible interfaces |
+| Page building | Dashboards, settings, forms, data tables, detail pages |
+| Theming | Theme selection, tokens, dark mode, brand customization |
+| Styling | Native props, CSS, Tailwind, documented StyleX integration |
+| React + TypeScript | Modern component patterns and typed application code |
+| CLI workflows | Search, component docs, templates, diagnostics |
+| Accessibility | Semantics, keyboard support, focus, forms, reduced motion |
+| Debugging | Imports, package versions, styles, providers, build errors |
+| Migration | Version checks, breaking changes, safe upgrades |
+| Quality | Typecheck, tests, production build, visual review |
 
-Features
-Component Knowledge — Understand component APIs, properties, variants, states, and composition patterns.
-Styling & Customization — Work with StyleX, CSS, Tailwind, and native component styling APIs.
-Theme System — Understand themes, design tokens, CSS variables, dark mode, and component overrides.
-Layout Architecture — Build complex interfaces using Astryx layout primitives and compound components.
-React Integration — Follow modern React 19+ and TypeScript development practices.
-CLI Integration — Discover components, documentation, templates, and themes using the Astryx CLI.
-Accessibility — Preserve keyboard navigation, focus management, semantic structure, and accessible interactions.
-Version Awareness — Verify component APIs against the installed Astryx version.
-Anti-Hallucination Rules — Avoid invented components, props, variants, and undocumented APIs.
-Production-Oriented Workflow — Follow structured implementation, customization, debugging, and validation processes.
-What Can It Do?
-Task	Description
-Build interfaces	Create complete React pages using Astryx
-Explore components	Discover components and their APIs
-Customize components	Modify appearance using supported styling methods
-Create themes	Work with design tokens and theme configuration
-Build layouts	Compose complex responsive interfaces
-Debug issues	Diagnose styling, import, and configuration problems
-Understand APIs	Explain props, variants, states, and component behavior
-Improve existing projects	Refactor generic React UI into Astryx components
-Create reusable patterns	Build consistent application-level UI components
-Supported Technologies
-Technology	Purpose
-React 19+	UI framework
-TypeScript	Type safety
-Astryx	Component system
-StyleX	Component styling
-CSS	Custom styling
-Tailwind CSS	Utility-first styling
-Next.js	React application framework
-Vite	Development environment
+## Repository layout
 
-Compatibility depends on the installed Astryx release and the project's configuration.
-
-Installation
-Option 1 — Clone the repository
-bash
-git clone https://github.com/YOUR_USERNAME/astryx-expert-skill.git
-
-
-Copy the skill into your project's agent skills directory:
-
-bash
-mkdir -p .agents/skills/astryx-expert
-
-cp astryx-expert-skill/SKILL.md \
-  .agents/skills/astryx-expert/SKILL.md
-
-
-Your project should look like this:
-
-text
-your-project/
-├── .agents/
-│   └── skills/
-│       └── astryx-expert/
-│           └── SKILL.md
-├── src/
-├── package.json
-└── ...
-
-Option 2 — Install manually
-Download SKILL.md from this repository.
-Create a folder named astryx-expert.
-Place SKILL.md inside it.
-Add the folder to your AI agent's supported skills directory.
-
-For other agents, use their documented skill discovery conventions.
-
-Usage
-
-Once installed, your AI agent can use Astryx Expert when working with Astryx projects.
-
-Example prompts:
-
-Build a dashboard
-
-text
-Build a modern analytics dashboard using Astryx.
-Use native Astryx components and follow its layout
-and styling conventions.
-
-
-Explore a component
-
-text
-Explain how the Dialog component works in Astryx.
-Show its API, props, variants, composition patterns,
-and customization options.
-
-
-Customize a component
-
-text
-Customize the Astryx Button component.
-Investigate its native styling API first,
-then implement the required visual changes.
-
-
-Create a theme
-
-text
-Create a custom Astryx theme with a consistent
-color palette, typography, spacing, and dark mode.
-
-
-Debug an existing project
-
-text
-Inspect my Astryx installation and identify
-why my components are not rendering correctly.
-
-
-Refactor existing UI
-
-text
-Refactor this React interface to use native
-Astryx components wherever possible.
-Preserve existing functionality.
-
-Customization Methods
-
-Astryx Expert teaches AI agents to select the appropriate customization method instead of immediately writing custom CSS.
-
-The recommended priority is:
-
-Native component properties.
-Theme tokens.
-Theme component overrides.
-StyleX (xstyle).
-CSS and Tailwind.
-Swizzle and source customization.
-
-This approach helps maintain consistency with the Astryx design system while reducing unnecessary overrides.
-
-Documentation Discovery
-
-The skill encourages agents to verify information using official documentation and the installed package version.
-
-Examples of CLI commands:
-
-bash
-npx @astryxdesign/cli component --list
-
-npx @astryxdesign/cli component Button --detail full
-
-npx @astryxdesign/cli docs
-
-npx @astryxdesign/cli theme list
-
-npx @astryxdesign/cli template --list
-
-
-The AI should prioritize installed TypeScript declarations, official documentation, and CLI output over assumptions or outdated examples.
-
-Project Structure
-text
-astryx-expert-skill/
-│
+```text
+AstryxSkill/
 ├── SKILL.md
 ├── README.md
-├── LICENSE
-└── .gitignore
-
-Planned Knowledge Base
-
-The project is designed to evolve into a more comprehensive documentation system:
-
-text
-astryx-expert-skill/
-│
-├── SKILL.md
-│
 ├── knowledge/
+│   ├── INDEX.md
+│   ├── architecture.md
+│   ├── installation.md
+│   ├── cli-reference.md
 │   ├── components.md
-│   ├── component-apis.md
-│   ├── styling.md
+│   ├── layout-and-composition.md
 │   ├── theming.md
-│   ├── layouts.md
-│   ├── patterns.md
+│   ├── styling.md
+│   ├── react-typescript.md
 │   ├── accessibility.md
-│   ├── examples.md
-│   └── cli.md
-│
-├── README.md
-└── LICENSE
+│   ├── responsive-design.md
+│   ├── patterns.md
+│   ├── data-and-state.md
+│   ├── performance.md
+│   ├── debugging.md
+│   ├── migration.md
+│   ├── testing.md
+│   ├── security.md
+│   └── glossary.md
+├── skills/
+│   ├── component-engineering.md
+│   ├── theme-engineering.md
+│   ├── page-engineering.md
+│   ├── debugging.md
+│   └── migration.md
+├── workflows/
+│   ├── discover-and-verify.md
+│   ├── build-a-page.md
+│   ├── customize-a-component.md
+│   ├── create-a-theme.md
+│   ├── debug-a-project.md
+│   └── release-checklist.md
+├── examples/
+│   ├── prompts.md
+│   ├── project-audit.md
+│   └── component-review.md
+├── templates/
+│   ├── implementation-plan.md
+│   └── bug-report.md
+└── scripts/
+    ├── inspect-project.mjs
+    └── verify-skill-links.mjs
+```
 
-Design Principles
+## Installation
 
-Astryx Expert follows several core principles:
+### Install into a project
 
-Native First — Prefer native Astryx components over custom implementations.
-Composition First — Build complex interfaces from smaller components.
-Tokens First — Use semantic design tokens instead of arbitrary values.
-Theme First — Prefer theme customization for consistent global changes.
-Accessibility First — Preserve accessible behavior.
-Documentation First — Verify APIs before implementation.
-Version Awareness — Respect the installed version.
-Minimal Customization — Avoid unnecessary CSS overrides and source modifications.
-Roadmap
-Initial Astryx Expert skill.
-React and TypeScript development guidelines.
-Component discovery workflow.
-Styling and customization guidelines.
-Theme and design token guidelines.
-CLI integration guidelines.
-Complete component reference.
-Detailed API documentation for every component.
-Automated documentation extraction.
-Component usage examples.
-Advanced theme customization reference.
-Ready-to-use UI patterns.
-Version-aware knowledge base generation.
-Automated API verification.
-Contributing
+Copy this repository's contents into the skill directory supported by your coding agent. For Codex-style project skills, a common location is:
 
-Contributions are welcome!
+```bash
+mkdir -p .agents/skills/astryx-expert
+cp -R /path/to/AstryxSkill/. .agents/skills/astryx-expert/
+```
 
-You can help improve Astryx Expert by:
+For other agents, use their documented skill discovery directory. Keep the whole folder structure; do not copy only `SKILL.md`, because the specialist references and workflows live alongside it.
 
-Adding component documentation.
-Improving usage examples.
-Documenting styling techniques.
-Adding theme customization patterns.
-Fixing incorrect or outdated information.
-Improving AI instructions.
-Adding real-world implementation examples.
+### Install with Git
 
-Before submitting changes, make sure all documented APIs are verified against the relevant Astryx version.
+```bash
+git clone https://github.com/ArtAstryx/AstryxSkill.git
+```
 
-Disclaimer
+Then copy the repository contents into the agent's skill directory.
 
-Astryx Expert Skill is an independent community project.
+## How the skill works
 
-It is not an official Astryx product and is not affiliated with or endorsed by the Astryx maintainers.
+1. The agent reads `SKILL.md`.
+2. It inspects the current project's package versions and existing instructions.
+3. It uses the installed Astryx CLI and declarations to discover the APIs.
+4. It loads only the relevant knowledge and workflow files.
+5. It implements the requested interface and validates the result.
 
-Astryx remains the source of truth for its official APIs, components, and documentation.
+## Astryx CLI discovery
 
-License
+Astryx's CLI is versioned with the project. Check the installed CLI's help before using any command:
 
-This project is distributed under the MIT License.
+```bash
+astryx --help
+```
 
-See LICENSE for details.
+Typical workflows include:
 
-<p align="center">
-<strong>Built for AI agents. Designed for better Astryx development.</strong>
-</p>
+```bash
+astryx init
+astryx search "date picker"
+astryx build "analytics dashboard with KPI cards"
+astryx component Button
+astryx docs theming
+astryx template <template-name> <output-path>
+astryx doctor
+```
+
+Exact commands and arguments can vary by release. If `astryx` is not on PATH, use the project's local CLI or the package manager's execution command. Do not treat examples in this README as a substitute for the installed CLI's help.
+
+## Core engineering principles
+
+1. **Native first** — use verified Astryx components and primitives.
+2. **Template first** — start pages from a suitable Astryx template when available.
+3. **Docs first** — inspect component docs before using a component.
+4. **Tokens first** — prefer semantic tokens over arbitrary colors and spacing.
+5. **Accessibility first** — preserve keyboard behavior, focus, and semantic structure.
+6. **Version aware** — match APIs and CLI to the installed release.
+7. **No hallucinated APIs** — never invent components, props, tokens, imports, or CLI flags.
+8. **Validate the build** — typecheck, test, build, and inspect the rendered UI.
+
+## Accuracy and version policy
+
+Astryx evolves. Component names, props, theme tokens, CLI commands, and package compatibility must be verified against the version installed in the target project. When documentation and local type declarations disagree, report the discrepancy and prioritize the installed package for compile-time correctness.
+
+## Contributing
+
+Contributions are welcome. Add verified component references, real examples, theme guidance, accessibility improvements, workflows, and corrections. Include the Astryx version used to verify API-specific claims. Avoid documenting guessed or outdated APIs.
+
+## Disclaimer
+
+Astryx Expert Skill is an independent community project. It is not affiliated with, maintained by, or endorsed by the Astryx maintainers. Astryx remains the source of truth for its official components, APIs, documentation, and releases.
+
+## License
+
+This project is distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
